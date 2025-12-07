@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>Front-end</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: 'poppins', sans-serif;
+
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .hero {
+            width: 80%;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            margin: auto;
+        }
+
+        .btn-box {
+            display: flex;
+            border-bottom: 1px solid #ccc;
+            justify-content: center;
+            align-items: center;
+            width: 50%;
+            margin: 100px auto;
+            background: #fff;
+            border-radius: 20px;
+        }
+
+        .btn-box button {
+            flex-basis: 50%;
+            display: inline-block;
+            padding: 14px 16px;
+            background: transparent;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            font-weight: normal;
+            font-size: 20px;
+            transition: background 0.5s;
+        }
+
+        .btn-box button:hover {
+            flex-basis: 50%;
+            display: inline-block;
+            padding: 14px 16px;
+            background: #ff523b;
+            color: #fff;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            font-weight: 300;
+            font-size: 20px;
+            transition: all 0.5s ease-in-out;
+        }
+
+        .content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 5% auto;
+            transform: translateX(100%);
+            position: absolute;
+            top: 140px;
+            transition: 0.3s;
+        }
+
+        .content-right img {
+            width: 350px;
+        }
+
+        .content-left {
+            flex-basis: 50%;
+        }
+
+        .content-left p {
+            font-size: 16px;
+            padding: 30px 0;
+        }
+
+        .content-left a {
+            width: 150px;
+            display: block;
+            padding: 8px 5px;
+            border-radius: 20px;
+            text-decoration: none;
+            background-color: #ff7846;
+            text-align: center;
+            color: #fff;
+            margin: 30px 0;
+            transition: background 0.5s;
+        }
+
+        #content0 {
+            transform: translateX(0px);
+        }
+
+        @media (max-width: 942px) {
+            .content {
+                flex-direction: column;
+                padding-top: 50px;
+            }
+
+            .btn-box {
+                margin: 20px auto;
+                flex-wrap: wrap;
+                width: 70%;
+            }
+
+            .hero {
+                overflow-y: auto;
+            }
+
+            .content {
+                padding-right: 20px;
+                text-align: center;
+            }
+
+            .content-left {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <div class="btn-box">
+            <button id="btn0" onclick="openfront()">Front-end</button>
+            <button id="btn1" onclick="openHTML()"><i class="ri-html5-line"></i>HTML</button>
+            <button id="btn2" onclick="openCSS()"><i class="ri-css3-line"></i>CSS</button>
+            <button id="btn3" onclick="openJS()"><i class="ri-javascript-line"></i>JS</button>
+        </div>
+
+        <div id="content0" class="content">
+            <div class="content-left">
+                <h1>Front-end core</h1>
+                <p>This image is a visual metaphor that simplifies the core technologies used in web development by
+                    comparing them to the human body. HTML, JavaScript, and CSS are likened to the skeleton, muscles,
+                    and skin, respectively. This analogy is often used in introductory web development courses to help
+                    beginners grasp the distinct roles each technology plays in creating a website.</p>
+            </div>
+            <div class="content-right">
+                <img src="front.png" alt="overviewimage">
+            </div>
+        </div>
+        <div id="content1" class="content">
+            <div class="content-left">
+                <h1>Overview</h1>
+                <p>HyperText Markup, the web's very core, A Language of structure, and so much more. It shapes the
+                    content, from image to text, The foundation on which all designs are annexed. With tags and
+                    elements, a document takes flight, The browser interprets, displaying the site.</p>
+                <h2>Speciality</h2>
+                <p> HTML (HyperText Markup Language) is the foundation of every website, acting as the blueprint that
+                    structures the content. It is a markup language that uses simple tags to define the different parts
+                    of a document. HTML is the backbone of the interactive internet.</p>
+                <a href="https://www.youtube.com/">WATCH VIDEO</a>
+            </div>
+            <div class="content-right">
+                <img src="html.png" alt="HTML">
+            </div>
+        </div>
+        <div id="content2" class="content">
+            <div class="content-left">
+                <h1>Overview</h1>
+                <p>The Style Sheet standard, where beauty resides, It controls the presentation, on what the look
+                    confides. It paints the HTML, from color to font, Manages layout and space, meeting every front.
+                    With cascading rules, it handles the flow, Making sites responsive, and putting on a show.</p>
+                <h2>Speciality</h2>
+                <p> CSS (Cascading Style Sheets) is the styling and presentation language of the web. Its specialty is
+                    to separate the content (HTML) from the design (CSS), allowing developers to control the visual look
+                    of an entire website efficiently. CSS governs everything the user sees, including the colors, fonts,
+                    layout, and spacing of elements. A key feature is Media Queries, which enable responsive design.</p>
+                <a href="https://www.youtube.com/">WATCH VIDEO</a>
+            </div>
+            <div class="content-right">
+                <img src="css.png" alt="CSS">
+            </div>
+        </div>
+        <div id="content3" class="content">
+            <div class="content-left">
+                <h1>Overview</h1>
+                <p>The language of action, the web's beating heart, It brings interactivity, playing a vital part. It
+                    handles the logic, the functions, and calls, Responding to clicks, before the page falls. Modifying
+                    the DOM, it changes the scene, Making dynamic features, robust and keen.</p>
+                <h2>Speciality</h2>
+                <p>JavaScript (JS) is the programming language that brings the web to life, adding behavior and
+                    interactivity to static HTML and CSS. Its primary specialty is manipulating the Document Object
+                    Model (DOM), which is the internal structure of the webpage, allowing it to dynamically change
+                    content, styles, and structure in response to user actions.</p>
+                <a href="https://www.youtube.com/">WATCH VIDEO</a>
+            </div>
+            <div class="content-right">
+                <img src="js.png" alt="JS">
+            </div>
+        </div>
+    </div>
+    <script>
+        var content0 = document.getElementById("content0");
+        var content1 = document.getElementById("content1");
+        var content2 = document.getElementById("content2");
+        var content3 = document.getElementById("content3");
+        var btn0 = document.getElementById("btn0");
+        var btn1 = document.getElementById("btn1");
+        var btn2 = document.getElementById("btn2");
+        var btn3 = document.getElementById("btn3");
+        function openfront() {
+            content0.style.transform = "translateX(0px)";
+            content1.style.transform = "translateX(100%)";
+            content2.style.transform = "translateX(100%)";
+            content3.style.transform = "translateX(100%)";
+
+            btn0.style.color = "#ff7846";
+            btn2.style.color = "black";
+            btn3.style.color = "black";
+            btn1.style.color = "black";
+        }
+        function openHTML() {
+            content0.style.transform = "translateX(-100%)";
+            content1.style.transform = "translateX(0px)";
+            content2.style.transform = "translateX(100%)";
+            content3.style.transform = "translateX(100%)";
+
+            btn0.style.color = "black";
+            btn1.style.color = "#ff7846";
+            btn2.style.color = "black";
+            btn3.style.color = "black";
+
+        }
+        function openCSS() {
+            content0.style.transform = "translateX(-100%)";
+            content1.style.transform = "translateX(-100%)";
+            content2.style.transform = "translateX(0px)";
+            content3.style.transform = "translateX(100%)";
+
+            btn0.style.color = "black";
+            btn2.style.color = "#ff7846";
+            btn1.style.color = "black";
+            btn3.style.color = "black";
+        }
+        function openJS() {
+            content0.style.transform = "translateX(-100%)";
+            content1.style.transform = "translateX(-100%)";
+            content2.style.transform = "translateX(-100%)";
+            content3.style.transform = "translateX(0px)";
+            btn0.style.color = "black";
+            btn3.style.color = "#ff7846";
+            btn1.style.color = "black";
+            btn2.style.color = "black";
+        }
+    </script>
+</body>
+
+</html>
